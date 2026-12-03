@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InstalaPro WISP</string>
+    <!-- URL real publicada de la app. Se valida en el build. -->
+    <string name="start_url">https://wisp-link-pro.base44.app/</string>
+</resources>

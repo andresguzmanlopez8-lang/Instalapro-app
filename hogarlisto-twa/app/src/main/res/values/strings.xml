@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HogarListo</string>
+    <!-- Sustituido por el workflow con el host real al compilar -->
+    <string name="launcher_url">https://daffy-hogar-listo-flow.base44.app/</string>
+    <string name="asset_statements">[{\"relation\":[\"delegate_permission/common.handle_all_urls\"],\"target\":{\"namespace\":\"web\",\"site\":\"https://daffy-hogar-listo-flow.base44.app\"}}]</string>
+</resources>

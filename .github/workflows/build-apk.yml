@@ -1,0 +1,55 @@
+name: Build Universal APK from AAB
+
+on: [workflow_dispatch]
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download latest signed AAB artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          RUN_ID=$(curl -s -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/$REPO/actions/workflows/build.yml/runs?status=success&per_page=1" \
+            | python3 -c "import json,sys; print(json.load(sys.stdin)['workflow_runs'][0]['id'])")
+          echo "AAB run: $RUN_ID"
+          ART_ID=$(curl -s -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/$REPO/actions/runs/$RUN_ID/artifacts" \
+            | python3 -c "import json,sys; print([a['id'] for a in json.load(sys.stdin)['artifacts'] if a['name']=='app-release-aab'][0])")
+          echo "Artifact: $ART_ID"
+          curl -sL -H "Authorization: Bearer $GH_TOKEN" -o aab.zip \
+            "https://api.github.com/repos/$REPO/actions/artifacts/$ART_ID/zip"
+          mkdir -p dist && unzip -o -q aab.zip -d dist
+          ls -lh dist/
+
+      - name: Decode Android Keystore
+        run: echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > release.keystore
+
+      - name: Get bundletool
+        run: curl -sL -o bundletool.jar https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar
+
+      - name: Build universal signed APK
+        run: |
+          AAB=$(ls dist/*.aab)
+          java -jar bundletool.jar build-apks \
+            --bundle="$AAB" \
+            --output=app.apks \
+            --mode=universal \
+            --ks=release.keystore \
+            --ks-pass=pass:${{ secrets.KEYSTORE_PASSWORD }} \
+            --ks-key-alias=${{ secrets.KEY_ALIAS }} \
+            --key-pass=pass:${{ secrets.KEY_PASSWORD }}
+          unzip -o -q app.apks universal.apk -d out
+          mv out/universal.apk app-release.apk
+
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-release-apk
+          path: app-release.apk

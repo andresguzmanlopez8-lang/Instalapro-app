@@ -1,0 +1,116 @@
+name: Build InstalaPro App nativa (AAB firmado)
+
+on:
+  workflow_dispatch:
+    inputs:
+      version_code:
+        description: 'versionCode (entero)'
+        required: false
+        default: '5'
+      version_name:
+        description: 'versionName (ej: 1.0.3)'
+        required: false
+        default: '1.0.4'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Gradle
+        run: |
+          curl -sL -o gradle.zip https://services.gradle.org/distributions/gradle-8.7-bin.zip
+          unzip -q gradle.zip -d $HOME/gradle-dist
+          echo "$HOME/gradle-dist/gradle-8.7/bin" >> $GITHUB_PATH
+
+      - name: Validar URL y ausencia de relleno
+        working-directory: instalapro-app
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          root = pathlib.Path("app/src/main")
+          files = [p for p in root.rglob("*") if p.is_file() and p.suffix in {".xml", ".java"}]
+          for bad in ["example.com", "PENDING", "localhost"]:
+              hits = [str(p) for p in files if bad in p.read_text(errors="ignore")]
+              assert not hits, f"Relleno {bad} presente en {hits}"
+          url = "wisp-link-pro.base44.app"
+          ok = [str(p) for p in files if url in p.read_text(errors="ignore")]
+          assert ok, "La URL real no esta en los recursos"
+          print("URL real verificada en:", ok)
+          PY
+
+      - name: Decode Android Keystore
+        run: echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > $RUNNER_TEMP/release.keystore
+
+      - name: Build Signed App Bundle (AAB)
+        working-directory: instalapro-app
+        run: |
+          gradle :app:bundleRelease \
+            -PversionCode=${{ github.event.inputs.version_code }} \
+            -PversionName=${{ github.event.inputs.version_name }} \
+            -Pandroid.injected.signing.store.file=$RUNNER_TEMP/release.keystore \
+            -Pandroid.injected.signing.store.password="${{ secrets.KEYSTORE_PASSWORD }}" \
+            -Pandroid.injected.signing.key.alias="${{ secrets.KEY_ALIAS }}" \
+            -Pandroid.injected.signing.key.password="${{ secrets.KEY_PASSWORD }}"
+
+      - name: Build Signed APK (para probar instalacion directa)
+        working-directory: instalapro-app
+        run: |
+          gradle :app:assembleRelease \
+            -PversionCode=${{ github.event.inputs.version_code }} \
+            -PversionName=${{ github.event.inputs.version_name }} \
+            -Pandroid.injected.signing.store.file=$RUNNER_TEMP/release.keystore \
+            -Pandroid.injected.signing.store.password="${{ secrets.KEYSTORE_PASSWORD }}" \
+            -Pandroid.injected.signing.key.alias="${{ secrets.KEY_ALIAS }}" \
+            -Pandroid.injected.signing.key.password="${{ secrets.KEY_PASSWORD }}"
+
+      - name: Verificar build y calcular hashes
+        working-directory: instalapro-app
+        run: |
+          AAB="app/build/outputs/bundle/release/app-release.aab"
+          APK="app/build/outputs/apk/release/app-release.apk"
+          cp "$AAB" "instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.aab"
+          cp "$APK" "instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.apk"
+          AAPT=$(ls $ANDROID_HOME/build-tools/*/aapt2 | tail -1)
+          echo "## InstalaPro WISP nativa" > /tmp/notes.md
+          echo "" >> /tmp/notes.md
+          echo '```' >> /tmp/notes.md
+          "$AAPT" dump badging "instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.apk" | grep -E "^(package|sdkVersion|targetSdkVersion|application-label)" >> /tmp/notes.md
+          echo '```' >> /tmp/notes.md
+          echo "" >> /tmp/notes.md
+          echo "**SHA-256 del AAB:**" >> /tmp/notes.md
+          echo '```' >> /tmp/notes.md
+          sha256sum "instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.aab" | awk '{print $1}' >> /tmp/notes.md
+          echo '```' >> /tmp/notes.md
+          echo "" >> /tmp/notes.md
+          echo "**Certificado:**" >> /tmp/notes.md
+          echo '```' >> /tmp/notes.md
+          keytool -printcert -jarfile "instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.aab" | grep -E "SHA1:|SHA256:" >> /tmp/notes.md
+          echo '```' >> /tmp/notes.md
+          echo "" >> /tmp/notes.md
+          echo "Contenedor nativo (WebView) de \`https://wisp-link-pro.base44.app\` · \`com.instalapro.wisp\` · versionCode \`${{ github.event.inputs.version_code }}\` · \`${{ github.event.inputs.version_name }}\`" >> /tmp/notes.md
+          cat /tmp/notes.md
+
+      - name: Publicar AAB y APK como Release de GitHub
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="instalapro-nativa-v${{ github.event.inputs.version_name }}"
+          AAB="instalapro-app/instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.aab"
+          APK="instalapro-app/instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.apk"
+          gh release create "$TAG" "$AAB" "$APK" \
+            --title "InstalaPro WISP nativa ${{ github.event.inputs.version_name }}" \
+            --notes-file /tmp/notes.md \
+            --repo "$GITHUB_REPOSITORY" || \
+          gh release upload "$TAG" "$AAB" "$APK" --clobber --repo "$GITHUB_REPOSITORY"

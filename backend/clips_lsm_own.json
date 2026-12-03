@@ -1,0 +1,998 @@
+{
+ "Buenos días": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/001.mp4",
+  "id": 1
+ },
+ "Buenas tardes": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/002.mp4",
+  "id": 2
+ },
+ "Buenas noches": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/003.mp4",
+  "id": 3
+ },
+ "Gracias": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/004.mp4",
+  "id": 4
+ },
+ "Por favor": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/005.mp4",
+  "id": 5
+ },
+ "Nos vemos": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/006.mp4",
+  "id": 6
+ },
+ "Adiós": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/007.mp4",
+  "id": 7
+ },
+ "Día": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/008.mp4",
+  "id": 8
+ },
+ "Hora": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/009.mp4",
+  "id": 9
+ },
+ "Semana": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/010.mp4",
+  "id": 10
+ },
+ "Minutos": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/011.mp4",
+  "id": 11
+ },
+ "Segundos": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/012.mp4",
+  "id": 12
+ },
+ "Lunes": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/013.mp4",
+  "id": 13
+ },
+ "Martes": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/014.mp4",
+  "id": 14
+ },
+ "Miércoles": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/015.mp4",
+  "id": 15
+ },
+ "Jueves": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/016.mp4",
+  "id": 16
+ },
+ "Viernes": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/017.mp4",
+  "id": 17
+ },
+ "Sábado": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/018.mp4",
+  "id": 18
+ },
+ "Domingo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/019.mp4",
+  "id": 19
+ },
+ "Enero": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/020.mp4",
+  "id": 20
+ },
+ "Febrero": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/021.mp4",
+  "id": 21
+ },
+ "Marzo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/022.mp4",
+  "id": 22
+ },
+ "Abril": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/023.mp4",
+  "id": 23
+ },
+ "Mayo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/024.mp4",
+  "id": 24
+ },
+ "Junio": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/025.mp4",
+  "id": 25
+ },
+ "Julio": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/026.mp4",
+  "id": 26
+ },
+ "Agosto": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/027.mp4",
+  "id": 27
+ },
+ "Septiembre": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/028.mp4",
+  "id": 28
+ },
+ "Octubre": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/029.mp4",
+  "id": 29
+ },
+ "Noviembre": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/030.mp4",
+  "id": 30
+ },
+ "Diciembre": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/031.mp4",
+  "id": 31
+ },
+ "Año": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/032.mp4",
+  "id": 32
+ },
+ "Calificación": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/033.mp4",
+  "id": 33
+ },
+ "Lección": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/034.mp4",
+  "id": 34
+ },
+ "Cuaderno": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/035.mp4",
+  "id": 35
+ },
+ "Escuela": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/036.mp4",
+  "id": 36
+ },
+ "Lápiz": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/037.mp4",
+  "id": 37
+ },
+ "Lectura": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/038.mp4",
+  "id": 38
+ },
+ "Lengua de señas": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/039.mp4",
+  "id": 39
+ },
+ "Examen": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/040.mp4",
+  "id": 40
+ },
+ "Escritura": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/041.mp4",
+  "id": 41
+ },
+ "Borrador": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/042.mp4",
+  "id": 42
+ },
+ "Sacapuntas": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/043.mp4",
+  "id": 43
+ },
+ "Regla": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/044.mp4",
+  "id": 44
+ },
+ "Colores": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/045.mp4",
+  "id": 45
+ },
+ "Abuela": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/046.mp4",
+  "id": 46
+ },
+ "Abuelo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/047.mp4",
+  "id": 47
+ },
+ "Esposa": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/048.mp4",
+  "id": 48
+ },
+ "Esposo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/049.mp4",
+  "id": 49
+ },
+ "Familia": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/050.mp4",
+  "id": 50
+ },
+ "Hermana": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/051.mp4",
+  "id": 51
+ },
+ "Hermano": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/052.mp4",
+  "id": 52
+ },
+ "Hijo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/053.mp4",
+  "id": 53
+ },
+ "Hija": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/054.mp4",
+  "id": 54
+ },
+ "Hombre": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/055.mp4",
+  "id": 55
+ },
+ "Mujer": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/056.mp4",
+  "id": 56
+ },
+ "Padre": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/057.mp4",
+  "id": 57
+ },
+ "Madre": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/058.mp4",
+  "id": 58
+ },
+ "Novia": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/059.mp4",
+  "id": 59
+ },
+ "Novio": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/060.mp4",
+  "id": 60
+ },
+ "Prima": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/061.mp4",
+  "id": 61
+ },
+ "Primo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/062.mp4",
+  "id": 62
+ },
+ "Sobrina": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/063.mp4",
+  "id": 63
+ },
+ "Sobrino": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/064.mp4",
+  "id": 64
+ },
+ "Tía": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/065.mp4",
+  "id": 65
+ },
+ "Tío": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/066.mp4",
+  "id": 66
+ },
+ "Habitación": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/067.mp4",
+  "id": 67
+ },
+ "Baño": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/068.mp4",
+  "id": 68
+ },
+ "Cocina": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/069.mp4",
+  "id": 69
+ },
+ "Cama": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/070.mp4",
+  "id": 70
+ },
+ "Casa": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/071.mp4",
+  "id": 71
+ },
+ "Armario": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/072.mp4",
+  "id": 72
+ },
+ "Cortina": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/073.mp4",
+  "id": 73
+ },
+ "Cuna": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/074.mp4",
+  "id": 74
+ },
+ "Techo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/075.mp4",
+  "id": 75
+ },
+ "Suelo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/076.mp4",
+  "id": 76
+ },
+ "Escaleras": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/077.mp4",
+  "id": 77
+ },
+ "Escoba": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/078.mp4",
+  "id": 78
+ },
+ "Lámpara": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/079.mp4",
+  "id": 79
+ },
+ "Mesa": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/080.mp4",
+  "id": 80
+ },
+ "Pared": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/081.mp4",
+  "id": 81
+ },
+ "Pasillo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/082.mp4",
+  "id": 82
+ },
+ "Panel": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/083.mp4",
+  "id": 83
+ },
+ "Ventana": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/084.mp4",
+  "id": 84
+ },
+ "Puerta": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/085.mp4",
+  "id": 85
+ },
+ "Adulto": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/086.mp4",
+  "id": 86
+ },
+ "Joven": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/087.mp4",
+  "id": 87
+ },
+ "Niño": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/088.mp4",
+  "id": 88
+ },
+ "Bebé": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/089.mp4",
+  "id": 89
+ },
+ "Feo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/090.mp4",
+  "id": 90
+ },
+ "Bonita": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/091.mp4",
+  "id": 91
+ },
+ "Mala persona": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/092.mp4",
+  "id": 92
+ },
+ "Sordo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/093.mp4",
+  "id": 93
+ },
+ "Mudo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/094.mp4",
+  "id": 94
+ },
+ "Fuerte": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/095.mp4",
+  "id": 95
+ },
+ "Gordo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/096.mp4",
+  "id": 96
+ },
+ "Alto": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/097.mp4",
+  "id": 97
+ },
+ "Bajo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/098.mp4",
+  "id": 98
+ },
+ "Buena persona": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/099.mp4",
+  "id": 99
+ },
+ "Ciego": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/100.mp4",
+  "id": 100
+ },
+ "Débil": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/101.mp4",
+  "id": 101
+ },
+ "Delgado": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/102.mp4",
+  "id": 102
+ },
+ "Cuchara": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/103.mp4",
+  "id": 103
+ },
+ "Cuchillo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/104.mp4",
+  "id": 104
+ },
+ "Plato": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/105.mp4",
+  "id": 105
+ },
+ "Vaso": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/106.mp4",
+  "id": 106
+ },
+ "Comida": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/107.mp4",
+  "id": 107
+ },
+ "Cena": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/108.mp4",
+  "id": 108
+ },
+ "Desayuno": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/109.mp4",
+  "id": 109
+ },
+ "Tenedor": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/110.mp4",
+  "id": 110
+ },
+ "Servilleta": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/111.mp4",
+  "id": 111
+ },
+ "Sal": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/112.mp4",
+  "id": 112
+ },
+ "Quiero más": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/113.mp4",
+  "id": 113
+ },
+ "No me gustó": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/114.mp4",
+  "id": 114
+ },
+ "Pendiente": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/115.mp4",
+  "id": 115
+ },
+ "Blusa": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/116.mp4",
+  "id": 116
+ },
+ "Bota": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/117.mp4",
+  "id": 117
+ },
+ "Camisa": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/118.mp4",
+  "id": 118
+ },
+ "Collar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/119.mp4",
+  "id": 119
+ },
+ "Guante": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/120.mp4",
+  "id": 120
+ },
+ "Pantalones": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/121.mp4",
+  "id": 121
+ },
+ "Pijama": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/122.mp4",
+  "id": 122
+ },
+ "Pantalones cortos": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/123.mp4",
+  "id": 123
+ },
+ "Traje": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/124.mp4",
+  "id": 124
+ },
+ "Vestido": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/125.mp4",
+  "id": 125
+ },
+ "Zapatos": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/126.mp4",
+  "id": 126
+ },
+ "Falda": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/127.mp4",
+  "id": 127
+ },
+ "Ropa interior": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/128.mp4",
+  "id": 128
+ },
+ "Barba": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/129.mp4",
+  "id": 129
+ },
+ "Bigote": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/130.mp4",
+  "id": 130
+ },
+ "Brazo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/131.mp4",
+  "id": 131
+ },
+ "Boca": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/132.mp4",
+  "id": 132
+ },
+ "Cabello": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/133.mp4",
+  "id": 133
+ },
+ "Cabeza": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/134.mp4",
+  "id": 134
+ },
+ "Cara": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/135.mp4",
+  "id": 135
+ },
+ "Pies": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/136.mp4",
+  "id": 136
+ },
+ "Dientes": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/137.mp4",
+  "id": 137
+ },
+ "Ojos": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/138.mp4",
+  "id": 138
+ },
+ "Orejas": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/139.mp4",
+  "id": 139
+ },
+ "Nariz": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/140.mp4",
+  "id": 140
+ },
+ "Oreja": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/141.mp4",
+  "id": 141
+ },
+ "Mejilla": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/142.mp4",
+  "id": 142
+ },
+ "Uña": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/143.mp4",
+  "id": 143
+ },
+ "Avión": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/144.mp4",
+  "id": 144
+ },
+ "Barco": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/145.mp4",
+  "id": 145
+ },
+ "Bicicleta": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/146.mp4",
+  "id": 146
+ },
+ "Camión": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/147.mp4",
+  "id": 147
+ },
+ "Helicóptero": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/148.mp4",
+  "id": 148
+ },
+ "Coche": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/149.mp4",
+  "id": 149
+ },
+ "Motocicleta": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/150.mp4",
+  "id": 150
+ },
+ "Taxi": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/151.mp4",
+  "id": 151
+ },
+ "Tractor": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/152.mp4",
+  "id": 152
+ },
+ "Tren": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/153.mp4",
+  "id": 153
+ },
+ "Metro": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/154.mp4",
+  "id": 154
+ },
+ "Autobús": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/155.mp4",
+  "id": 155
+ },
+ "Furgoneta": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/156.mp4",
+  "id": 156
+ },
+ "Aeropuerto": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/157.mp4",
+  "id": 157
+ },
+ "Biblioteca": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/158.mp4",
+  "id": 158
+ },
+ "Centro": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/159.mp4",
+  "id": 159
+ },
+ "Cine": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/160.mp4",
+  "id": 160
+ },
+ "Circo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/161.mp4",
+  "id": 161
+ },
+ "Edificio": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/162.mp4",
+  "id": 162
+ },
+ "Hospital": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/163.mp4",
+  "id": 163
+ },
+ "Hotel": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/164.mp4",
+  "id": 164
+ },
+ "Mercado": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/165.mp4",
+  "id": 165
+ },
+ "Museo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/166.mp4",
+  "id": 166
+ },
+ "Restaurante": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/167.mp4",
+  "id": 167
+ },
+ "Supermercado": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/168.mp4",
+  "id": 168
+ },
+ "Café": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/169.mp4",
+  "id": 169
+ },
+ "Yo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/170.mp4",
+  "id": 170
+ },
+ "Tú": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/171.mp4",
+  "id": 171
+ },
+ "Él": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/172.mp4",
+  "id": 172
+ },
+ "Ella": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/173.mp4",
+  "id": 173
+ },
+ "Ellos": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/174.mp4",
+  "id": 174
+ },
+ "Ellas": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/175.mp4",
+  "id": 175
+ },
+ "Nosotros": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/176.mp4",
+  "id": 176
+ },
+ "Nosotras": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/177.mp4",
+  "id": 177
+ },
+ "Ustedes": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/178.mp4",
+  "id": 178
+ },
+ "Nadie": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/179.mp4",
+  "id": 179
+ },
+ "Alguien": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/180.mp4",
+  "id": 180
+ },
+ "Abrazar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/181.mp4",
+  "id": 181
+ },
+ "Amar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/182.mp4",
+  "id": 182
+ },
+ "Arreglar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/183.mp4",
+  "id": 183
+ },
+ "Asustar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/184.mp4",
+  "id": 184
+ },
+ "Ayudar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/185.mp4",
+  "id": 185
+ },
+ "Buscar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/186.mp4",
+  "id": 186
+ },
+ "Callar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/187.mp4",
+  "id": 187
+ },
+ "Cerrar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/188.mp4",
+  "id": 188
+ },
+ "Creer": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/189.mp4",
+  "id": 189
+ },
+ "Comer": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/190.mp4",
+  "id": 190
+ },
+ "Parar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/191.mp4",
+  "id": 191
+ },
+ "Dormir": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/192.mp4",
+  "id": 192
+ },
+ "Abofetear": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/193.mp4",
+  "id": 193
+ },
+ "Guardar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/194.mp4",
+  "id": 194
+ },
+ "Jugar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/195.mp4",
+  "id": 195
+ },
+ "Recoger": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/196.mp4",
+  "id": 196
+ },
+ "Llorar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/197.mp4",
+  "id": 197
+ },
+ "Mentir": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/198.mp4",
+  "id": 198
+ },
+ "Oír": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/199.mp4",
+  "id": 199
+ },
+ "Olvidar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/200.mp4",
+  "id": 200
+ },
+ "Hacer": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/201.mp4",
+  "id": 201
+ },
+ "Reír": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/202.mp4",
+  "id": 202
+ },
+ "Lanzar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/203.mp4",
+  "id": 203
+ },
+ "Pedir": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/204.mp4",
+  "id": 204
+ },
+ "Limpiar": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/205.mp4",
+  "id": 205
+ },
+ "Actor": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/206.mp4",
+  "id": 206
+ },
+ "Bombero": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/207.mp4",
+  "id": 207
+ },
+ "Doctor": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/208.mp4",
+  "id": 208
+ },
+ "Profesor": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/209.mp4",
+  "id": 209
+ },
+ "Camarero": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/210.mp4",
+  "id": 210
+ },
+ "Policía": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/211.mp4",
+  "id": 211
+ },
+ "Presidente": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/212.mp4",
+  "id": 212
+ },
+ "Secretario": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/213.mp4",
+  "id": 213
+ },
+ "Carpintero": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/214.mp4",
+  "id": 214
+ },
+ "Mecánico": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/215.mp4",
+  "id": 215
+ },
+ "Zapatero": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/216.mp4",
+  "id": 216
+ },
+ "Estilista": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/217.mp4",
+  "id": 217
+ },
+ "Costura": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/218.mp4",
+  "id": 218
+ },
+ "Aguascalientes": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/219.mp4",
+  "id": 219
+ },
+ "B. C. Norte": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/220.mp4",
+  "id": 220
+ },
+ "B. C. Sur": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/221.mp4",
+  "id": 221
+ },
+ "Campeche": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/222.mp4",
+  "id": 222
+ },
+ "Coahuila": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/223.mp4",
+  "id": 223
+ },
+ "Colima": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/224.mp4",
+  "id": 224
+ },
+ "Chiapas": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/225.mp4",
+  "id": 225
+ },
+ "Chihuahua": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/226.mp4",
+  "id": 226
+ },
+ "Sinaloa": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/227.mp4",
+  "id": 227
+ },
+ "Durango": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/228.mp4",
+  "id": 228
+ },
+ "Guanajuato": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/229.mp4",
+  "id": 229
+ },
+ "Guerrero": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/230.mp4",
+  "id": 230
+ },
+ "Hidalgo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/231.mp4",
+  "id": 231
+ },
+ "Jalisco": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/232.mp4",
+  "id": 232
+ },
+ "México": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/233.mp4",
+  "id": 233
+ },
+ "Michoacán": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/234.mp4",
+  "id": 234
+ },
+ "Morelos": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/235.mp4",
+  "id": 235
+ },
+ "Nayarit": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/236.mp4",
+  "id": 236
+ },
+ "Nuevo León": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/237.mp4",
+  "id": 237
+ },
+ "Oaxaca": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/238.mp4",
+  "id": 238
+ },
+ "Puebla": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/239.mp4",
+  "id": 239
+ },
+ "Querétaro": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/240.mp4",
+  "id": 240
+ },
+ "Quintana Roo": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/241.mp4",
+  "id": 241
+ },
+ "San Luis Potosí": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/242.mp4",
+  "id": 242
+ },
+ "Sonora": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/243.mp4",
+  "id": 243
+ },
+ "Tabasco": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/244.mp4",
+  "id": 244
+ },
+ "Tamaulipas": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/245.mp4",
+  "id": 245
+ },
+ "Tlaxcala": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/246.mp4",
+  "id": 246
+ },
+ "Veracruz": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/247.mp4",
+  "id": 247
+ },
+ "Yucatán": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/248.mp4",
+  "id": 248
+ },
+ "Zacatecas": {
+  "url": "https://kufgnidnzuwysezuqmvb.supabase.co/storage/v1/object/public/lsm_videos/249.mp4",
+  "id": 249
+ }
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Azul oscuro de la identidad InstalaPro WISP -->
+    <color name="toolbar_background">#0B2A4A</color>
+</resources>

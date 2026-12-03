@@ -1,0 +1,1 @@
+AOTI_RUNTIME_CHECK_INPUTS=1 python your_script.py

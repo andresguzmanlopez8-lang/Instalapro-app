@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.instalapro.wisp'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.instalapro.wisp"
+        minSdk 24
+        targetSdk 36
+        // versionCode / versionName se inyectan con -PversionCode / -PversionName
+        versionCode project.hasProperty('versionCode') ? project.property('versionCode').toInteger() : 3
+        versionName project.hasProperty('versionName') ? project.property('versionName') : "1.0.2"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Alinear kotlin-stdlib-jdk7/8 con kotlin-stdlib (se fusionaron en 1.8)
+    constraints {
+        implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22") {
+            because("align kotlin stdlib versions")
+        }
+        implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22") {
+            because("align kotlin stdlib versions")
+        }
+    }
+
+    // Biblioteca oficial de Google para Trusted Web Activities
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0'
+    // Tema AppCompat requerido por la LauncherActivity
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+}
