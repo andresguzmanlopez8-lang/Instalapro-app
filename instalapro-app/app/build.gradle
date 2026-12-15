@@ -11,8 +11,8 @@ android {
         minSdk 24
         targetSdk 36
         // versionCode / versionName se inyectan con -PversionCode / -PversionName
-        versionCode project.hasProperty('versionCode') ? project.property('versionCode').toInteger() : 5
-        versionName project.hasProperty('versionName') ? project.property('versionName') : "1.0.4"
+        versionCode project.hasProperty('versionCode') ? project.property('versionCode').toInteger() : 8
+        versionName project.hasProperty('versionName') ? project.property('versionName') : "1.1.0"
     }
 
     buildTypes {
@@ -25,4 +25,21 @@ android {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
+}
+
+dependencies {
+    // Alinear kotlin-stdlib-jdk7/8 con kotlin-stdlib (se fusionaron en 1.8)
+    constraints {
+        implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22") {
+            because("align kotlin stdlib versions")
+        }
+        implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22") {
+            because("align kotlin stdlib versions")
+        }
+    }
+
+    // Google Play Billing: suscripciones PRO desde la app nativa
+    implementation 'com.android.billingclient:billing:7.1.1'
+    // Google Mobile Ads (AdMob): anuncios para usuarios Free
+    implementation 'com.google.android.gms:play-services-ads:23.6.0'
 }

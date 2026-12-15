@@ -6,11 +6,11 @@ on:
       version_code:
         description: 'versionCode (entero)'
         required: false
-        default: '5'
+        default: '8'
       version_name:
-        description: 'versionName (ej: 1.0.3)'
+        description: 'versionName (ej: 1.1.0)'
         required: false
-        default: '1.0.4'
+        default: '1.1.0'
 
 permissions:
   contents: write

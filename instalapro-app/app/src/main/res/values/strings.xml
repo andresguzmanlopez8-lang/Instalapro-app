@@ -1,6 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">InstalaPro WISP</string>
-    <!-- URL real publicada de la app. Se valida en el build. -->
-    <string name="start_url">https://wisp-link-pro.base44.app/</string>
+    <!-- URL real publicada de la app. Se valida en el build. El parametro
+         base44_native=1 activa el modo app nativa en la web. -->
+    <string name="start_url">https://wisp-link-pro.base44.app/?base44_native=1</string>
+
+    <!-- AdMob: IDs DE PRUEBA de Google hasta crear la cuenta AdMob real.
+         Reemplazar por los IDs reales al publicar. -->
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_banner_unit">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_interstitial_unit">ca-app-pub-3940256099942544/1033173712</string>
 </resources>
