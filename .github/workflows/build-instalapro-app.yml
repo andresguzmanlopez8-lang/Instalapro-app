@@ -56,7 +56,14 @@ jobs:
           PY
 
       - name: Decode Android Keystore
-        run: echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > $RUNNER_TEMP/release.keystore
+        run: |
+          echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > $RUNNER_TEMP/release.keystore
+          MAGIC=$(head -c 4 $RUNNER_TEMP/release.keystore | od -An -tx1 | tr -d ' \n')
+          if [ "$MAGIC" = "feedfeed" ]; then KS=$RUNNER_TEMP/release.jks; else KS=$RUNNER_TEMP/release.p12; fi
+          cp $RUNNER_TEMP/release.keystore $KS
+          echo "Tipo de keystore detectado (magic): $MAGIC -> $KS"
+          ls -l $KS
+          echo "KEYSTORE_PATH=$KS" >> $GITHUB_ENV
 
       - name: Build Signed App Bundle (AAB)
         working-directory: instalapro-app
@@ -64,7 +71,7 @@ jobs:
           gradle :app:bundleRelease \
             -PversionCode=${{ inputs.version_code || '8' }} \
             -PversionName=${{ inputs.version_name || '1.1.0' }} \
-            -Pandroid.injected.signing.store.file=$RUNNER_TEMP/release.keystore \
+            -Pandroid.injected.signing.store.file=$KEYSTORE_PATH \
             -Pandroid.injected.signing.store.password="${{ secrets.KEYSTORE_PASSWORD }}" \
             -Pandroid.injected.signing.key.alias="${{ secrets.KEY_ALIAS }}" \
             -Pandroid.injected.signing.key.password="${{ secrets.KEY_PASSWORD }}"
@@ -75,7 +82,7 @@ jobs:
           gradle :app:assembleRelease \
             -PversionCode=${{ inputs.version_code || '8' }} \
             -PversionName=${{ inputs.version_name || '1.1.0' }} \
-            -Pandroid.injected.signing.store.file=$RUNNER_TEMP/release.keystore \
+            -Pandroid.injected.signing.store.file=$KEYSTORE_PATH \
             -Pandroid.injected.signing.store.password="${{ secrets.KEYSTORE_PASSWORD }}" \
             -Pandroid.injected.signing.key.alias="${{ secrets.KEY_ALIAS }}" \
             -Pandroid.injected.signing.key.password="${{ secrets.KEY_PASSWORD }}"
