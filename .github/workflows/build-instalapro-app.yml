@@ -56,13 +56,27 @@ jobs:
           PY
 
       - name: Decode Android Keystore
+        env:
+          KS_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_PASS: ${{ secrets.KEY_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: |
           echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > $RUNNER_TEMP/release.keystore
           MAGIC=$(head -c 4 $RUNNER_TEMP/release.keystore | od -An -tx1 | tr -d ' \n')
-          if [ "$MAGIC" = "feedfeed" ]; then KS=$RUNNER_TEMP/release.jks; else KS=$RUNNER_TEMP/release.p12; fi
-          cp $RUNNER_TEMP/release.keystore $KS
-          echo "Tipo de keystore detectado (magic): $MAGIC -> $KS"
-          ls -l $KS
+          SIZE=$(wc -c < $RUNNER_TEMP/release.keystore)
+          echo "Keystore decodificado: magic=$MAGIC size=$SIZE"
+          KS=$RUNNER_TEMP/release.p12
+          if keytool -list -keystore $RUNNER_TEMP/release.keystore -storetype JKS -storepass "$KS_PASS" >/dev/null 2>&1; then
+            echo "Origen JKS: convirtiendo a PKCS12..."
+            keytool -importkeystore -srckeystore $RUNNER_TEMP/release.keystore -srcstoretype JKS -srcstorepass "$KS_PASS" -srcalias "$KEY_ALIAS" -destkeystore $KS -deststoretype PKCS12 -deststorepass "$KS_PASS" -destkeypass "$KEY_PASS" -destalias "$KEY_ALIAS" -noprompt
+          elif keytool -list -keystore $RUNNER_TEMP/release.keystore -storetype PKCS12 -storepass "$KS_PASS" >/dev/null 2>&1; then
+            echo "Origen PKCS12: usando tal cual..."
+            cp $RUNNER_TEMP/release.keystore $KS
+          else
+            echo "::error title=Keystore no legible::magic=$MAGIC size=$SIZE: keytool no pudo abrirlo como JKS ni como PKCS12 con la contrasena configurada"
+            exit 1
+          fi
+          keytool -list -keystore $KS -storetype PKCS12 -storepass "$KS_PASS" | head -5
           echo "KEYSTORE_PATH=$KS" >> $GITHUB_ENV
 
       - name: Build Signed App Bundle (AAB)
