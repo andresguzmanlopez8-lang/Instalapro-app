@@ -382,10 +382,10 @@ public class MainActivity extends Activity {
         QueryProductDetailsParams params = QueryProductDetailsParams.newBuilder()
                 .setProductList(products)
                 .build();
-        billingClient.queryProductDetailsAsync(params, (billingResult, productDetailsList) -> {
+        billingClient.queryProductDetailsAsync(params, (billingResult, queryResult) -> {
             if (billingResult.getResponseCode() == BillingClient.BillingResponseCode.OK
-                    && productDetailsList != null) {
-                for (ProductDetails pd : productDetailsList) {
+                    && queryResult != null && queryResult.getProductDetailsList() != null) {
+                for (ProductDetails pd : queryResult.getProductDetailsList()) {
                     productDetailsCache.put(pd.getProductId(), pd);
                 }
             }
@@ -418,7 +418,9 @@ public class MainActivity extends Activity {
                     .build());
             billingClient.queryProductDetailsAsync(
                     QueryProductDetailsParams.newBuilder().setProductList(products).build(),
-                    (billingResult, productDetailsList) -> {
+                    (billingResult, queryResult) -> {
+                        java.util.List<ProductDetails> productDetailsList =
+                                queryResult == null ? null : queryResult.getProductDetailsList();
                         if (billingResult.getResponseCode() == BillingClient.BillingResponseCode.OK
                                 && productDetailsList != null && !productDetailsList.isEmpty()) {
                             ProductDetails p0 = productDetailsList.get(0);
