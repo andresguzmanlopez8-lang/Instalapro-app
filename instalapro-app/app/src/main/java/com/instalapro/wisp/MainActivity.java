@@ -407,8 +407,8 @@ public class MainActivity extends Activity {
             return;
         }
         ProductDetails pd = productDetailsCache.get(productId);
-        if (pd == null || pd.getSubscriptionProductDetails() == null
-                || pd.getSubscriptionProductDetails().isEmpty()) {
+        if (pd == null || pd.getSubscriptionOfferDetails() == null
+                || pd.getSubscriptionOfferDetails().isEmpty()) {
             // Cargar detalles de este producto y reintentar una vez
             List<QueryProductDetailsParams.Product> products = new ArrayList<>();
             products.add(QueryProductDetailsParams.Product.newBuilder()
@@ -433,15 +433,12 @@ public class MainActivity extends Activity {
     }
 
     private void launchFlow(String callId, ProductDetails pd) {
-        if (pd.getSubscriptionProductDetails() == null
-                || pd.getSubscriptionProductDetails().isEmpty()
-                || pd.getSubscriptionProductDetails().get(0).getSubscriptionOfferDetails() == null
-                || pd.getSubscriptionProductDetails().get(0).getSubscriptionOfferDetails().isEmpty()) {
+        if (pd.getSubscriptionOfferDetails() == null
+                || pd.getSubscriptionOfferDetails().isEmpty()) {
             resolverFallo(callId, "offer_not_found");
             return;
         }
-        String offerToken = pd.getSubscriptionProductDetails().get(0)
-                .getSubscriptionOfferDetails().get(0).getOfferToken();
+        String offerToken = pd.getSubscriptionOfferDetails().get(0).getOfferToken();
         BillingFlowParams params = BillingFlowParams.newBuilder()
                 .setProductDetailsParamsList(java.util.Collections.singletonList(
                         BillingFlowParams.ProductDetailsParams.newBuilder()
