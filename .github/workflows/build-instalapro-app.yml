@@ -1,6 +1,11 @@
 name: Build InstalaPro App nativa (AAB firmado)
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'instalapro-app/**'
+      - '.github/workflows/build-instalapro-app.yml'
   workflow_dispatch:
     inputs:
       version_code:
@@ -57,8 +62,8 @@ jobs:
         working-directory: instalapro-app
         run: |
           gradle :app:bundleRelease \
-            -PversionCode=${{ github.event.inputs.version_code }} \
-            -PversionName=${{ github.event.inputs.version_name }} \
+            -PversionCode=${{ inputs.version_code || '8' }} \
+            -PversionName=${{ inputs.version_name || '1.1.0' }} \
             -Pandroid.injected.signing.store.file=$RUNNER_TEMP/release.keystore \
             -Pandroid.injected.signing.store.password="${{ secrets.KEYSTORE_PASSWORD }}" \
             -Pandroid.injected.signing.key.alias="${{ secrets.KEY_ALIAS }}" \
@@ -68,8 +73,8 @@ jobs:
         working-directory: instalapro-app
         run: |
           gradle :app:assembleRelease \
-            -PversionCode=${{ github.event.inputs.version_code }} \
-            -PversionName=${{ github.event.inputs.version_name }} \
+            -PversionCode=${{ inputs.version_code || '8' }} \
+            -PversionName=${{ inputs.version_name || '1.1.0' }} \
             -Pandroid.injected.signing.store.file=$RUNNER_TEMP/release.keystore \
             -Pandroid.injected.signing.store.password="${{ secrets.KEYSTORE_PASSWORD }}" \
             -Pandroid.injected.signing.key.alias="${{ secrets.KEY_ALIAS }}" \
@@ -80,37 +85,37 @@ jobs:
         run: |
           AAB="app/build/outputs/bundle/release/app-release.aab"
           APK="app/build/outputs/apk/release/app-release.apk"
-          cp "$AAB" "instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.aab"
-          cp "$APK" "instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.apk"
+          cp "$AAB" "instalapro-wisp-v${{ inputs.version_name || '1.1.0' }}-versionCode${{ inputs.version_code || '8' }}-release.aab"
+          cp "$APK" "instalapro-wisp-v${{ inputs.version_name || '1.1.0' }}-versionCode${{ inputs.version_code || '8' }}-release.apk"
           AAPT=$(ls $ANDROID_HOME/build-tools/*/aapt2 | tail -1)
           echo "## InstalaPro WISP nativa" > /tmp/notes.md
           echo "" >> /tmp/notes.md
           echo '```' >> /tmp/notes.md
-          "$AAPT" dump badging "instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.apk" | grep -E "^(package|sdkVersion|targetSdkVersion|application-label)" >> /tmp/notes.md
+          "$AAPT" dump badging "instalapro-wisp-v${{ inputs.version_name || '1.1.0' }}-versionCode${{ inputs.version_code || '8' }}-release.apk" | grep -E "^(package|sdkVersion|targetSdkVersion|application-label)" >> /tmp/notes.md
           echo '```' >> /tmp/notes.md
           echo "" >> /tmp/notes.md
           echo "**SHA-256 del AAB:**" >> /tmp/notes.md
           echo '```' >> /tmp/notes.md
-          sha256sum "instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.aab" | awk '{print $1}' >> /tmp/notes.md
+          sha256sum "instalapro-wisp-v${{ inputs.version_name || '1.1.0' }}-versionCode${{ inputs.version_code || '8' }}-release.aab" | awk '{print $1}' >> /tmp/notes.md
           echo '```' >> /tmp/notes.md
           echo "" >> /tmp/notes.md
           echo "**Certificado:**" >> /tmp/notes.md
           echo '```' >> /tmp/notes.md
-          keytool -printcert -jarfile "instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.aab" | grep -E "SHA1:|SHA256:" >> /tmp/notes.md
+          keytool -printcert -jarfile "instalapro-wisp-v${{ inputs.version_name || '1.1.0' }}-versionCode${{ inputs.version_code || '8' }}-release.aab" | grep -E "SHA1:|SHA256:" >> /tmp/notes.md
           echo '```' >> /tmp/notes.md
           echo "" >> /tmp/notes.md
-          echo "Contenedor nativo (WebView) de \`https://wisp-link-pro.base44.app\` · \`com.instalapro.wisp\` · versionCode \`${{ github.event.inputs.version_code }}\` · \`${{ github.event.inputs.version_name }}\`" >> /tmp/notes.md
+          echo "Contenedor nativo (WebView) de \`https://wisp-link-pro.base44.app\` · \`com.instalapro.wisp\` · versionCode \`${{ inputs.version_code || '8' }}\` · \`${{ inputs.version_name || '1.1.0' }}\`" >> /tmp/notes.md
           cat /tmp/notes.md
 
       - name: Publicar AAB y APK como Release de GitHub
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          TAG="instalapro-nativa-v${{ github.event.inputs.version_name }}"
-          AAB="instalapro-app/instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.aab"
-          APK="instalapro-app/instalapro-wisp-v${{ github.event.inputs.version_name }}-versionCode${{ github.event.inputs.version_code }}-release.apk"
+          TAG="instalapro-nativa-v${{ inputs.version_name || '1.1.0' }}"
+          AAB="instalapro-app/instalapro-wisp-v${{ inputs.version_name || '1.1.0' }}-versionCode${{ inputs.version_code || '8' }}-release.aab"
+          APK="instalapro-app/instalapro-wisp-v${{ inputs.version_name || '1.1.0' }}-versionCode${{ inputs.version_code || '8' }}-release.apk"
           gh release create "$TAG" "$AAB" "$APK" \
-            --title "InstalaPro WISP nativa ${{ github.event.inputs.version_name }}" \
+            --title "InstalaPro WISP nativa ${{ inputs.version_name || '1.1.0' }}" \
             --notes-file /tmp/notes.md \
             --repo "$GITHUB_REPOSITORY" || \
           gh release upload "$TAG" "$AAB" "$APK" --clobber --repo "$GITHUB_REPOSITORY"
