@@ -39,9 +39,10 @@ import com.google.android.gms.ads.AdView;
 import com.google.android.gms.ads.FullScreenContentCallback;
 import com.google.android.gms.ads.LoadAdError;
 import com.google.android.gms.ads.MobileAds;
-import com.google.android.gms.ads.consent.ConsentForm;
-import com.google.android.gms.ads.consent.ConsentInformation;
-import com.google.android.gms.ads.consent.ConsentRequestParameters;
+import com.google.android.ump.ConsentForm;
+import com.google.android.ump.ConsentInformation;
+import com.google.android.ump.ConsentRequestParameters;
+import com.google.android.ump.UserMessagingPlatform;
 import com.google.android.gms.ads.interstitial.InterstitialAd;
 import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback;
 
@@ -555,12 +556,14 @@ public class MainActivity extends Activity {
     // ---------- AdMob (solo plan Gratis) ----------
     private void initAdsWithConsent() {
         try {
-            ConsentInformation consentInfo = ConsentInformation.getInstance(this);
+            ConsentInformation consentInfo = UserMessagingPlatform.getConsentInformation(this);
             ConsentRequestParameters params = new ConsentRequestParameters.Builder().build();
             consentInfo.requestConsentInfoUpdate(this, params,
                     () -> {
                         if (consentInfo.getConsentStatus() == ConsentInformation.ConsentStatus.REQUIRED) {
-                            ConsentForm.loadAndShowConsentFormIfRequired(this, formError -> initMobileAds());
+                            UserMessagingPlatform.loadConsentForm(this,
+                                    form -> form.show(this, formError -> initMobileAds()),
+                                    formError -> initMobileAds());
                         } else {
                             initMobileAds();
                         }
